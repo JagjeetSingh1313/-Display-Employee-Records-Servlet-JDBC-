@@ -144,13 +144,3 @@ If you want to run all three parts under a single Tomcat instance:
    * Part C (Attendance): `http://localhost:8080/PartC_AttendancePortal/attendance.jsp`
 
 5. Verify database connectivity and credentials in each Servlet file.
-
----
-
-## 👨‍💻 Author
-
-Nimbus Submission by
-Harsh Kumar
-23BCS13912
-3rd Year CSE Student
-Submitted for: *Web Application Development using Servlets & JSP*
